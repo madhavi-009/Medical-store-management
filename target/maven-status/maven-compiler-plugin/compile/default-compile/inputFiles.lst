@@ -1,0 +1,15 @@
+C:\Users\pitta\Downloads\Application\src\main\java\com\example\medicalstore\config\CorsConfig.java
+C:\Users\pitta\Downloads\Application\src\main\java\com\example\medicalstore\controller\CustomerController.java
+C:\Users\pitta\Downloads\Application\src\main\java\com\example\medicalstore\controller\DashboardController.java
+C:\Users\pitta\Downloads\Application\src\main\java\com\example\medicalstore\controller\MedicineController.java
+C:\Users\pitta\Downloads\Application\src\main\java\com\example\medicalstore\controller\SaleController.java
+C:\Users\pitta\Downloads\Application\src\main\java\com\example\medicalstore\entity\Customer.java
+C:\Users\pitta\Downloads\Application\src\main\java\com\example\medicalstore\entity\Medicine.java
+C:\Users\pitta\Downloads\Application\src\main\java\com\example\medicalstore\entity\Sale.java
+C:\Users\pitta\Downloads\Application\src\main\java\com\example\medicalstore\MedicalStoreApplication.java
+C:\Users\pitta\Downloads\Application\src\main\java\com\example\medicalstore\repository\CustomerRepository.java
+C:\Users\pitta\Downloads\Application\src\main\java\com\example\medicalstore\repository\MedicineRepository.java
+C:\Users\pitta\Downloads\Application\src\main\java\com\example\medicalstore\repository\SaleRepository.java
+C:\Users\pitta\Downloads\Application\src\main\java\com\example\medicalstore\service\CustomerService.java
+C:\Users\pitta\Downloads\Application\src\main\java\com\example\medicalstore\service\MedicineService.java
+C:\Users\pitta\Downloads\Application\src\main\java\com\example\medicalstore\service\SaleService.java
